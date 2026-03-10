@@ -23,9 +23,11 @@ export default function Home() {
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 1, delay: 0.2 }}
-            className="text-5xl md:text-7xl font-serif text-gold mb-6 tracking-widest"
+            className="text-5xl md:text-7xl font-serif text-gold mb-6 tracking-widest leading-tight"
           >
-            천유경과 화령대륙
+            천유경<br />
+            <span className="text-3xl md:text-5xl block my-4 text-gold/80">그리고</span>
+            화령대륙
           </motion.h1>
           <motion.p
             initial={{ opacity: 0 }}
